@@ -68,3 +68,16 @@ La cadena de conexión se encuentra configurada en el archivo appsettings.json y
 - Curso: Lenguajes Avanzados.
 - Profesor: MSc. Allam Mauricio Fernández Rivera.
 - Año: 2026.
+
+
+## Pruebas de funcionamiento
+
+Se realizaron pruebas del sistema en una segunda computadora para verificar su correcto funcionamiento.
+
+- Conexión con la base de datos SQL Server.
+- Inicio de sesión como administrador.
+- Inicio de sesión como empleado.
+- Visualización del menú según el rol del usuario.
+- Consulta de los registros existentes en el sistema.
+- Ejecución del proyecto desde Visual Studio.
+
