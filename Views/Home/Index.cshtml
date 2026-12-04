@@ -2,15 +2,97 @@
     ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center mt-5">
-
-    <h1>Sistema de Administración de Gimnasio</h1>
-
+<div class="mb-4">
+    <h1>Panel principal</h1>
     <h4>Bienvenido, @User.Identity?.Name</h4>
-
-    <p>
-        Seleccione una opción del menú para administrar
-        la información del gimnasio.
+    <p class="text-muted">
+        Seleccione el módulo que desea administrar.
     </p>
-
 </div>
+
+@if (User.Identity?.IsAuthenticated == true)
+{
+    <div class="row g-3">
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5>Clientes</h5>
+                    <p>Registro y administración de clientes.</p>
+                    <a asp-controller="Clientes" asp-action="Index"
+                       class="btn btn-primary">Ingresar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5>Membresías</h5>
+                    <p>Administración de membresías del gimnasio.</p>
+                    <a asp-controller="Membresias" asp-action="Index"
+                       class="btn btn-primary">Ingresar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5>Pagos</h5>
+                    <p>Registro y consulta de pagos.</p>
+                    <a asp-controller="Pagos" asp-action="Index"
+                       class="btn btn-primary">Ingresar</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5>Asistencias</h5>
+                    <p>Control de asistencias de los clientes.</p>
+                    <a asp-controller="Asistencias" asp-action="Index"
+                       class="btn btn-primary">Ingresar</a>
+                </div>
+            </div>
+        </div>
+
+        @if (User.IsInRole("Administrador"))
+        {
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5>Planes de membresía</h5>
+                        <p>Administración de los planes disponibles.</p>
+                        <a asp-controller="PlanesMembresia" asp-action="Index"
+                           class="btn btn-primary">Ingresar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5>Usuarios</h5>
+                        <p>Administración de usuarios del sistema.</p>
+                        <a asp-controller="Usuarios" asp-action="Index"
+                           class="btn btn-primary">Ingresar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h5>Roles</h5>
+                        <p>Administración de roles del sistema.</p>
+                        <a asp-controller="Roles" asp-action="Index"
+                           class="btn btn-primary">Ingresar</a>
+                    </div>
+                </div>
+            </div>
+        }
+
+    </div>
+}

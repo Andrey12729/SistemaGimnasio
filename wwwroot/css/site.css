@@ -1,31 +1,245 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    html {
+        font-size: 16px;
+    }
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    background-color: #eef2f6;
+    font-family: Arial, sans-serif;
+    color: #334155;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+/* Menu principal */
+.navbar {
+    background-color: #1e293b !important;
+    padding: 12px 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.navbar .nav-link {
+    color: #e2e8f0 !important;
+    padding: 8px 12px !important;
+    border-radius: 5px;
+}
+
+    .navbar .nav-link:hover {
+        background-color: #334155;
+        color: white !important;
+    }
+
+.navbar-toggler {
+    background-color: #e2e8f0;
+}
+
+/* Contenido principal */
+main {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Titulos */
+h1, h2, h3, h4 {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+hr {
+    border-color: #cbd5e1;
+    margin: 20px 0;
+}
+
+/* Tablas */
+.table {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    margin-top: 20px;
+}
+
+    .table thead th {
+        background-color: #1e293b;
+        color: white;
+        font-weight: 500;
+    }
+
+    .table td,
+    .table th {
+        padding: 13px;
+        vertical-align: middle;
+    }
+
+    .table tbody tr:nth-child(even) td {
+        background-color: #f8fafc;
+    }
+
+    .table tbody tr:hover td {
+        background-color: #eaf1fa;
+    }
+
+    .table td a {
+        font-size: 14px;
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+        .table td a:hover {
+            text-decoration: underline;
+        }
+
+/* Botones */
+.btn {
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+    .btn-primary:hover {
+        background-color: #1d4ed8;
+        border-color: #1d4ed8;
+    }
+
+.btn-success {
+    background-color: #15803d;
+    border-color: #15803d;
+}
+
+.btn-danger {
+    background-color: #dc2626;
+    border-color: #dc2626;
+}
+
+.btn-secondary {
+    background-color: #64748b;
+    border-color: #64748b;
+}
+
+/* Formularios */
+.form-control,
+.form-select {
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+    .form-control:focus,
+    .form-select:focus {
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #334155;
+}
+
+/* Tarjetas */
+.card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    background-color: #1e293b;
+    color: white;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* Enlaces */
+a {
+    color: #2563eb;
+}
+
+    a:hover {
+        color: #1d4ed8;
+    }
+
+/* Mensajes de validacion */
+.text-danger {
+    font-size: 14px;
+}
+
+/* Pie de pagina */
+.footer {
+    background-color: white;
+    color: #64748b;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Estilos de la plantilla */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color);
+    text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start;
+}
+
+/* Pantallas pequenas */
+@media (max-width: 768px) {
+    main {
+        padding: 15px;
+        margin-top: 15px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    .table td,
+    .table th {
+        padding: 8px;
+    }
 }
